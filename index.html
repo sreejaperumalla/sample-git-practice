@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Git Practice Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #4facfe, #00f2fe);
+            text-align: center;
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: rgba(0,0,0,0.3);
+            padding: 20px;
+        }
+        .container {
+            margin-top: 50px;
+        }
+        button {
+            padding: 10px 20px;
+            border: none;
+            background-color: white;
+            color: #333;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: #ddd;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🚀 Welcome to My Git Practice</h1>
+    <p>Learning Git step by step</p>
+</header>
+
+<div class="container">
+    <h2>Hello, Sreeja 👋</h2>
+    <p>This is a sample HTML page for Git practice.</p>
+    
+    <button onclick="showMessage()">Click Me</button>
+    <p id="message"></p>
+</div>
+
+<script>
+    function showMessage() {
+        document.getElementById("message").innerText = "🎉 You clicked the button!";
+    }
+</script>
+
+</body>
+</html>
